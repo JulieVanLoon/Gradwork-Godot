@@ -1,0 +1,120 @@
+[gd_scene format=3 uid="uid://byqx0mq7jbb54"]
+
+[ext_resource type="Terrain3DMaterial" uid="uid://b1okjr82kxap4" path="res://Assets/Terrain/terrain_3d_material.tres" id="1_tny2r"]
+[ext_resource type="Terrain3DAssets" uid="uid://bseuhu7jytfk1" path="res://Assets/Terrain/terrain_3d_assets.tres" id="2_k580q"]
+[ext_resource type="Material" uid="uid://cgk4glwmc4vk2" path="res://addons/terrain_3d/extras/shaders/M_ocean.tres" id="3_po3o5"]
+[ext_resource type="PackedScene" uid="uid://cf15kxjcdo7dw" path="res://Assets/Models/SmallScene.fbx" id="5_5ncm4"]
+[ext_resource type="PackedScene" uid="uid://cla412qq2odxe" path="res://Assets/Prefabs/Cabin.tscn" id="6_gejy8"]
+[ext_resource type="Material" uid="uid://dm0h77ufxuuxn" path="res://Assets/Materials/MAT_Sea.tres" id="9_jrbp2"]
+[ext_resource type="PackedScene" uid="uid://bsg53e88e80ar" path="res://Assets/Prefabs/Bridge.tscn" id="12_pm1jh"]
+[ext_resource type="PackedScene" uid="uid://deojnk7qsgtr3" path="res://Assets/Prefabs/Tree.tscn" id="14_hwhf5"]
+[ext_resource type="PackedScene" uid="uid://d1is2vanviix8" path="res://Assets/Prefabs/Bridge_support.tscn" id="16_kq7qc"]
+[ext_resource type="PackedScene" uid="uid://bedxcyptij54f" path="res://Assets/Prefabs/Pole.tscn" id="18_h848y"]
+[ext_resource type="PackedScene" uid="uid://yurksnkrpodw" path="res://Assets/Prefabs/FenceCenter.tscn" id="19_h848y"]
+[ext_resource type="PackedScene" uid="uid://cjgawuhyjeev1" path="res://Assets/Prefabs/crate.tscn" id="20_twhuq"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_dbkgd"]
+size = Vector2(10, 10)
+subdivide_width = 30
+subdivide_depth = 30
+orientation = 1
+
+[node name="Node3D" type="Node3D" unique_id=1957712953]
+
+[node name="Terrain3D" type="Terrain3D" parent="." unique_id=143813992]
+data_directory = "res://Assets/Terrain"
+material = ExtResource("1_tny2r")
+assets = ExtResource("2_k580q")
+vertex_spacing = 0.3
+displacement_sharpness = 0.5
+ocean_material = ExtResource("3_po3o5")
+top_level = true
+metadata/_edit_lock_ = true
+
+[node name="Sea" type="Node3D" parent="." unique_id=1360571359]
+transform = Transform3D(4.7792745, 0, 0, 0, 4.7792745, 0, 0, 0, 4.7792745, 83.57362, 1.4512339, 32.775375)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Sea" unique_id=332795853]
+transform = Transform3D(0.33070803, 0, 0, 0, 0.33070803, 0, 0, 0, 0.33070803, -12.502909, -0.20198357, -4.2790375)
+material_override = ExtResource("9_jrbp2")
+gi_mode = 0
+mesh = SubResource("QuadMesh_dbkgd")
+
+[node name="SmallScene" parent="." unique_id=1521345622 instance=ExtResource("5_5ncm4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.900732, 4.419306, 22.975607)
+visible = false
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=90380742]
+transform = Transform3D(-0.8775375, -0.09001435, -0.4709834, -0.41346502, 0.6394911, 0.64814955, 0.2428469, 0.76351064, -0.59839517, 23.002136, 6.7185082, 10.262804)
+light_energy = 0.97
+light_specular = 0.0
+shadow_enabled = true
+shadow_bias = 0.25
+shadow_normal_bias = 1.235
+shadow_blur = 0.458
+directional_shadow_mode = 1
+directional_shadow_split_1 = 0.59
+directional_shadow_fade_start = 0.0
+directional_shadow_max_distance = 30.0
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1629241289]
+transform = Transform3D(-0.9935908, 0.072590224, -0.08664949, 1.1895653e-08, 0.7665554, 0.64217824, 0.1130375, 0.63806236, -0.76164234, 24.423326, 5.4114532, 9.727251)
+current = true
+fov = 50.0
+
+[node name="Cabin2" parent="." unique_id=1263299179 instance=ExtResource("6_gejy8")]
+transform = Transform3D(-0.611037, 0, 0.791602, 0, 1, 0, -0.791602, 0, -0.611037, 24.132425, 2.3388581, 14.750343)
+
+[node name="SM_Bridge" parent="." unique_id=1934435664 instance=ExtResource("12_pm1jh")]
+transform = Transform3D(0.72905225, 0, -0.6844581, 0, 1, 0, 0.6844581, 0, 0.72905225, 21.754509, 1.4450449, 11.981322)
+
+[node name="SM_Tree" parent="." unique_id=807058314 instance=ExtResource("14_hwhf5")]
+transform = Transform3D(-0.24831598, 0, 0.9686791, 0, 1, 0, -0.9686791, 0, -0.24831598, 25.962297, 1.5092173, 14.566887)
+
+[node name="SM_Tree2" parent="." unique_id=1515389276 instance=ExtResource("14_hwhf5")]
+transform = Transform3D(0.9206741, 0, 0.39033222, 0, 1, 0, -0.39033222, 0, 0.9206741, 20.477242, 3.1379645, 13.558285)
+
+[node name="SM_BridgeSupport" parent="." unique_id=1458191722 instance=ExtResource("16_kq7qc")]
+transform = Transform3D(0.7694247, 0, -0.63873756, 0, 1, 0, 0.63873756, 0, 0.7694247, 22.119053, 0.24654883, 12.2909775)
+
+[node name="SM_BridgeSupport2" parent="." unique_id=502322375 instance=ExtResource("16_kq7qc")]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 21.46795, 0.31851274, 11.712817)
+
+[node name="SM_pole" parent="." unique_id=996158737 instance=ExtResource("18_h848y")]
+transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70710677, 22.238106, 1.3697709, 12.8301525)
+
+[node name="SM_pole2" parent="." unique_id=195311119 instance=ExtResource("18_h848y")]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 22.623976, 1.3729587, 12.422981)
+
+[node name="Fence" type="Node3D" parent="." unique_id=648530749]
+transform = Transform3D(0.96279824, 0, 0.27022123, 0, 1, 0, -0.27022123, 0, 0.96279824, 27.323622, 3.2830734, 15.297872)
+
+[node name="SM_pole3" parent="Fence" unique_id=1238190510 instance=ExtResource("18_h848y")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.87381744, 0.037031174, -0.22379494)
+
+[node name="Cube_003" parent="Fence" unique_id=523125629 instance=ExtResource("19_h848y")]
+transform = Transform3D(5.9604645e-08, 0, 1, 0, 1, 0, -1, 0, 5.9604645e-08, 0.6081581, 0.2440331, -0.22695255)
+
+[node name="SM_pole4" parent="Fence" unique_id=471899602 instance=ExtResource("18_h848y")]
+transform = Transform3D(0.96685106, 0, 0.25534093, 0, 1, 0, -0.25534093, 0, 0.96685106, 0.38691902, 0.031391144, -0.2208376)
+
+[node name="Cube_004" parent="Fence" unique_id=2103183571 instance=ExtResource("19_h848y")]
+transform = Transform3D(-0.5542955, 0, 0.8323201, 0, 1, 0, -0.8323201, 0, -0.5542955, 0.17696762, 0.23797035, -0.10770893)
+
+[node name="SM_pole5" parent="Fence" unique_id=1478330421 instance=ExtResource("18_h848y")]
+transform = Transform3D(0.76003927, 0, 0.64987713, 0, 1, 0, -0.64987713, 0, 0.76003927, 0.0003490448, 0.019868374, 0.030506134)
+
+[node name="Cube_005" parent="Fence" unique_id=1078180888 instance=ExtResource("19_h848y")]
+transform = Transform3D(-0.7473529, 0, 0.6644273, 0, 1, 0, -0.6644273, 0, -0.7473529, -0.17390823, 0.2306366, 0.2107153)
+
+[node name="SM_pole6" parent="Fence" unique_id=1002994387 instance=ExtResource("18_h848y")]
+transform = Transform3D(0.48359403, 0, 0.8752924, 0, 1, 0, -0.8752924, 0, 0.48359403, -0.31824112, 0.01794815, 0.3697815)
+
+[node name="SM_pole7" parent="Fence" unique_id=1046983069 instance=ExtResource("18_h848y")]
+transform = Transform3D(0.9730784, 0, -0.23047417, 0, 1, 0, 0.23047417, 0, 0.9730784, -0.5267391, 0.03587246, 0.81844234)
+
+[node name="Cube_006" parent="Fence" unique_id=1626042638 instance=ExtResource("19_h848y")]
+transform = Transform3D(0.92787516, 0, -0.3728913, 0, 1, 0, 0.3728913, 0, 0.92787516, -0.435812, 0.21705174, 0.60305214)
+
+[node name="SM_Crate" parent="." unique_id=210528935 instance=ExtResource("20_twhuq")]
+transform = Transform3D(0.8347286, 0, 0.5506616, 0, 1, 0, -0.5506616, 0, 0.8347286, 22.976805, 1.405554, 13.811153)

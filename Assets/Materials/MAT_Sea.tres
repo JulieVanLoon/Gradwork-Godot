@@ -1,0 +1,19 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dm0h77ufxuuxn"]
+
+[ext_resource type="Shader" uid="uid://dlit102fd34fo" path="res://Assets/Shaders/Sea.tres" id="1_jgcqb"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_jgcqb")
+shader_parameter/Wave_Scale = 1.305
+shader_parameter/Wave_Speed = 0.01
+shader_parameter/WaveStrength = 0.37
+shader_parameter/Water_Depth = 0.6
+shader_parameter/Refraction_Scale = 0.67
+shader_parameter/Refraction_Speed = 0.025
+shader_parameter/Refraction_Strength = 1.08
+shader_parameter/Color3 = Color(0.16036484, 0.16788712, 0.74202555, 1)
+shader_parameter/Color2 = Color(0.17103931, 0.4326629, 0.8565591, 1)
+shader_parameter/Color1 = Color(0.31470793, 0.6966246, 0.9250588, 1)
+shader_parameter/Intersection_Foam_Dept = 0.155
+shader_parameter/Intersection_Foam_Spread = 2.1

@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://b2op1pvxfp2y4"]
+
+[ext_resource type="Material" uid="uid://chx5liyb8s3rv" path="res://Assets/Materials/MAT_Toon.tres" id="1_at812"]
+[ext_resource type="ArrayMesh" uid="uid://ljuowjl1kk27" path="res://Assets/Models/sm_Stump.tres" id="2_1to0e"]
+
+[node name="SM_Stump" type="MeshInstance3D" unique_id=1024762096]
+transform = Transform3D(0.13119166, 0, -0.99135697, 0, 1, 0, 0.99135697, 0, 0.13119166, 0, 0, 0)
+material_override = ExtResource("1_at812")
+mesh = ExtResource("2_1to0e")

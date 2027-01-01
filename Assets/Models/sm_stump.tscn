@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://dif57u28r7enc"]
+
+[ext_resource type="PackedScene" uid="uid://ktfn5ywaxobv" path="res://Assets/Models/SM_Stump.fbx" id="1_h1hak"]
+
+[node name="Node3D" type="Node3D" unique_id=1279258089]
+
+[node name="SM_Stump" parent="." unique_id=1482889456 instance=ExtResource("1_h1hak")]

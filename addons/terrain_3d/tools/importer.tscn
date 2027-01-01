@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://js0ely0a7blr"]
+
+[ext_resource type="Script" uid="uid://cib2rig7vup10" path="res://addons/terrain_3d/tools/importer.gd" id="1_60b8f"]
+[ext_resource type="Material" uid="uid://cgk4glwmc4vk2" path="res://addons/terrain_3d/extras/shaders/M_ocean.tres" id="1_ij0dh"]
+
+[sub_resource type="Terrain3DMaterial" id="Terrain3DMaterial_555ul"]
+_shader_parameters = {
+&"bias_distance": null,
+&"blend_sharpness": null,
+&"debug_heightmap": null,
+&"depth_blur": null,
+&"distant_normal_scale": null,
+&"flat_terrain_normals": null,
+&"general_uniforms": null,
+&"ground_level": null,
+&"heightmap_black_height": null,
+&"heightmap_white_height": null,
+&"mipmap_bias": null,
+&"mipmaps": null,
+&"private": null,
+&"region_blend": null
+}
+show_checkered = true
+show_heightmap = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ij0dh"]
+transparency = 4
+cull_mode = 2
+vertex_color_use_as_albedo = true
+backlight_enabled = true
+backlight = Color(0.5, 0.5, 0.5, 1)
+distance_fade_mode = 1
+distance_fade_min_distance = 128.0
+distance_fade_max_distance = 96.0
+metadata/terrain3d_generated_material = true
+
+[sub_resource type="Terrain3DMeshAsset" id="Terrain3DMeshAsset_kcdxh"]
+generated_type = 1
+height_offset = 0.5
+density = 10.0
+material_override = SubResource("StandardMaterial3D_ij0dh")
+last_lod = 0
+last_shadow_lod = 0
+lod0_range = 128.0
+
+[sub_resource type="Terrain3DAssets" id="Terrain3DAssets_34j6c"]
+mesh_list = Array[Terrain3DMeshAsset]([SubResource("Terrain3DMeshAsset_kcdxh")])
+
+[node name="Importer" type="Terrain3D" unique_id=1368829174]
+data_directory = "res://Assets/Terrain"
+material = SubResource("Terrain3DMaterial_555ul")
+assets = SubResource("Terrain3DAssets_34j6c")
+mesh_lods = 8
+displacement_sharpness = 0.5
+ocean_material = ExtResource("1_ij0dh")
+show_checkered = true
+show_heightmap = true
+top_level = true
+script = ExtResource("1_60b8f")
+height_file_name = "D:/DAE/GradWork/grad-work/Assets/Textures/Heightmaps/Terrain_heightmap.png"
+import_position = Vector2i(-60, -20)
+height_scale = 100.0
+destination_directory = "res://Assets/Terrain"
+metadata/_edit_lock_ = true

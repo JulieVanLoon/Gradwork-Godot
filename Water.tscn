@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://bgjfvmay3n5wt"]
+
+[ext_resource type="Material" uid="uid://dm0h77ufxuuxn" path="res://Assets/Materials/MAT_Sea.tres" id="1_4nnwq"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_dbkgd"]
+size = Vector2(10, 10)
+subdivide_width = 30
+subdivide_depth = 30
+orientation = 1
+
+[sub_resource type="SphereMesh" id="SphereMesh_ip1fc"]
+
+[node name="Node3D" type="Node3D" unique_id=1360571359]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=332795853]
+transform = Transform3D(0.97371703, 0, 0, 0, 0.973717, 0, 0, 0, 0.973717, 0, 0, 0)
+material_override = ExtResource("1_4nnwq")
+gi_mode = 0
+mesh = SubResource("QuadMesh_dbkgd")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=734413867]
+transform = Transform3D(3.5603385, 0, 0, 0, 8.093904, 0, 0, 0, 3.5603385, 0, -0.39021337, 0)
+visible = false
+mesh = SubResource("SphereMesh_ip1fc")

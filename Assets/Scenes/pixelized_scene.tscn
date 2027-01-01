@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://d0web0ii1ryob"]
+
+[ext_resource type="PackedScene" uid="uid://byqx0mq7jbb54" path="res://Assets/Scenes/Terrain.tscn" id="1_snrx3"]
+
+[node name="SubViewportContainer" type="SubViewportContainer" unique_id=1096021907]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1493.0
+offset_bottom = -840.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(4.5, 4.5)
+
+[node name="SubViewport" type="SubViewport" parent="." unique_id=2011240366]
+handle_input_locally = false
+scaling_3d_mode = 5
+size = Vector2i(427, 240)
+render_target_update_mode = 4
+
+[node name="Node3D" parent="SubViewport" unique_id=1957712953 instance=ExtResource("1_snrx3")]

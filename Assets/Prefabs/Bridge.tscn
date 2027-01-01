@@ -1,0 +1,46 @@
+[gd_scene format=4 uid="uid://bsg53e88e80ar"]
+
+[ext_resource type="Material" uid="uid://chx5liyb8s3rv" path="res://Assets/Materials/MAT_Toon.tres" id="1_htudp"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pkb3g"]
+resource_name = "Material.001"
+vertex_color_use_as_albedo = true
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+emission_energy_multiplier = 0.0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_ejg7o"]
+_surfaces = [{
+"aabb": AABB(-0.9492344, -0.088317685, -0.31328523, 1.898469, 0.14992596, 0.62657046),
+"format": 34359742465,
+"index_count": 120,
+"index_data": PackedByteArray("AAABAAIAAgADAAAAAQAAAAQAAwACAAUABQAGAAMABgAFAAcACAAFAAIABwAFAAgABwAJAAYACQAHAAoACgALAAkADAAEAAsACwAKAAwABAAMAAEADQAMAAoAAQAMAA0ADgAKAAcACgAOAA0ABwAPAA4ACAAPAAcAEAAPAAgAEQAOAA8ADwAQABEAEgANAA4ADgARABIAEQAQABMACAATABAAEwASABEADQASABQAEwAIABUAAgAVAAgAFQACAAEAEgATABYAFQAWABMAFgAUABIAAQAXABUAFgAVABcADQAXAAEAFwAUABYAFAAXAA0A"),
+"name": "Material.001",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("gEFcP+fftL1CR2Y+gEFcPz1HgLxCR2Y+gEFcPz1HgLxCR2a+gEFcP+fftL1CR2a+AACAM+fftL1CR2Y+AACAMz1HgLxCR2a+AACAM+fftL1CR2a+fkFcvz1HgLxCR2a+AACAMz1HgLzsZqC+fkFcv+fftL1CR2a+fkFcvz1HgLxCR2Y+fkFcv+fftL1CR2Y+AACAMz1HgLxCR2Y+AACAMz1HgLzsZqA+BwFzvz1HgLzsZqA+BwFzvz1HgLzsZqC+BwFzv/ZYfD3sZqC+BwFzv/ZYfD3sZqA+AACAM/ZYfD3sZqA+AACAM/ZYfD3sZqC+CQFzP/ZYfD3sZqA+CQFzPz1HgLzsZqC+CQFzP/ZYfD3sZqC+CQFzPz1HgLzsZqA+")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_rn318"]
+resource_name = "Plane_015"
+_surfaces = [{
+"aabb": AABB(-0.9492344, -0.088317685, -0.31328523, 1.898469, 0.14992596, 0.62657046),
+"attribute_data": PackedByteArray("AFXwvWYqkD6UviO+qL6lPpjIyL6we60+pCLbviQElD5wdX4/BCo4P13tQT8EKjg/Xe1BP1Y1vD5wdX4/VjW8PvMnRz88wFE/2JBIPzxYUz+Z30g/sHRgP3cqRz/SyWE/c7tqP8nJYT+PUmk/yTFgP84DaT9WFVM/8LhqPzTAUT/wuGo/NMBRP84DaT9WFVM/U8pYP8k2Uz9y8Fg/OMBRP9iQSD88WFM/8ydHPzzAUT93Kkc/0slhP5nfSD+wdGA/FBlZPzxTYD/18lg/zslhP49SaT/JMWA/c7tqP8nJYT+PUmk/yTFgP4RrZz9PSV4/ZUxnPwgwVT/OA2k/VhVTPxQZWT88U2A/U8pYP8k2Uz9DAVk/plFePyTiWD9gOFU/ApdKP/5ZXj/id0o/tkBVP5nfSD+wdGA/2JBIPzxYUz+iItu+TCGDP5ZYxb52eHs/kN4cvvOZdz/wVPC93CqCP6Qi274kBJQ+mMjIvrB7rT6XEMe+JxspP6Mi275VIig/lljFvnZ4ez+iItu+TCGDP/BU8L3cKoI/kN4cvvOZdz+STiC+pDwlP/hU8L11NSY/lL4jvqi+pT4AVfC9ZiqQPm51fj8EKjg/Xe1BPwQqOD9d7UE/VjW8PnB1fj9WNbw+"),
+"format": 34359742487,
+"index_count": 120,
+"index_data": PackedByteArray("AAABAAIAAgADAAAABAAFAAYABgAHAAQACAAJAAoACgALAAgADAANAA4ADgAPAAwAEAARABIAEgATABAAEwASABQAFAAVABMAFgAXABgAGAAZABYAGQAYABoAGgAbABkAHAAdAB4AHgAfABwAHQAcACAAIQAfAB4AIAAiAB0AHgAjACEAJAAiACAAIQAjACUAIAAmACQAJQAnACEAJAAmACcAJwAlACQAKAApACoAKgArACgALAAtAC4ALgAvACwALwAuADAAMAAxAC8AMgAzADQANAA1ADIANQA0ADYANgA3ADUAOAA5ADoAOgA7ADgA"),
+"material": SubResource("StandardMaterial3D_pkb3g"),
+"name": "Material.001",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 60,
+"vertex_data": PackedByteArray("gEFcP+fftL1CR2Y+gEFcPz1HgLxCR2Y+gEFcPz1HgLxCR2a+gEFcP+fftL1CR2a+CQFzP/ZYfD3sZqC+CQFzP/ZYfD3sZqA+AACAM/ZYfD3sZqA+AACAM/ZYfD3sZqC+CQFzP/ZYfD3sZqC+CQFzPz1HgLzsZqC+CQFzPz1HgLzsZqA+CQFzP/ZYfD3sZqA+BwFzv/ZYfD3sZqA+BwFzvz1HgLzsZqA+BwFzvz1HgLzsZqC+BwFzv/ZYfD3sZqC+BwFzv/ZYfD3sZqC+BwFzvz1HgLzsZqC+AACAMz1HgLzsZqC+AACAM/ZYfD3sZqC+CQFzPz1HgLzsZqC+CQFzP/ZYfD3sZqC+CQFzP/ZYfD3sZqA+CQFzPz1HgLzsZqA+AACAMz1HgLzsZqA+AACAM/ZYfD3sZqA+BwFzvz1HgLzsZqA+BwFzv/ZYfD3sZqA+BwFzvz1HgLzsZqA+fkFcvz1HgLxCR2Y+fkFcvz1HgLxCR2a+BwFzvz1HgLzsZqC+AACAMz1HgLzsZqA+AACAMz1HgLzsZqC+AACAMz1HgLxCR2Y+AACAMz1HgLxCR2a+gEFcPz1HgLxCR2Y+gEFcPz1HgLxCR2a+CQFzPz1HgLzsZqA+CQFzPz1HgLzsZqC+fkFcv+fftL1CR2a+fkFcvz1HgLxCR2a+fkFcvz1HgLxCR2Y+fkFcv+fftL1CR2Y+gEFcP+fftL1CR2a+gEFcPz1HgLxCR2a+AACAMz1HgLxCR2a+AACAM+fftL1CR2a+fkFcvz1HgLxCR2a+fkFcv+fftL1CR2a+fkFcv+fftL1CR2Y+fkFcvz1HgLxCR2Y+AACAMz1HgLxCR2Y+AACAM+fftL1CR2Y+gEFcPz1HgLxCR2Y+gEFcP+fftL1CR2Y+AACAM/ZYfD3sZqC+AACAM/ZYfD3sZqA+BwFzv/ZYfD3sZqA+BwFzv/ZYfD3sZqC+////f/9/TsP///9//3+Aw////3//f7rB////f/9/hcH/f/////////9//////////3//////////f////////////39OugCA////f4m/AID///9//38Bl////3//f8KZAAD/f066//8AAP9/ib///wAA/3//f/3oAAD/f/9/O+b/////9gCEv/////8DAX2//////30AwL//////cADGv/////8MAPm//////wAA/7//f/9/9gB6wP9//38DAYDA/3//f30APcD/f/9/cAA3wP9//38MAAXA/3//fwAA/7//fwAAAACTwP9/AAAAAN7B/38AAKwH/7//fwAAggj/v/9/AAA/AP+//38AAD8A/7//fwAANgD/v/9/AAA2AP+//38AAKwH/7//fwAAAADewf9/AACCCP+//38AAAAAk8AAAP9//3+wvAAA/3//f368AAD/f/9/Q74AAP9//394vv////+3zyLY/////8fSm9b/////CZF59/////9UjNT5/////3M5udz/////TDYl2/9//3+3z9un/3//f8fSY6n/f/9/CZGEiP9//39UjCqG/3//f3M5RaP/f/9/TDbZpP9//////////3//////////f/////////9/////////")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_ejg7o")
+
+[node name="SM_Bridge" type="MeshInstance3D" unique_id=1934435664]
+material_override = ExtResource("1_htudp")
+mesh = SubResource("ArrayMesh_rn318")

@@ -1,0 +1,38 @@
+[gd_resource type="Terrain3DMaterial" format=3 uid="uid://vrthakpalfe1"]
+
+[ext_resource type="Shader" uid="uid://co5bcdahvliqw" path="res://Assets/Shaders/SH_Terrain.gdshader" id="1_molxx"]
+
+[resource]
+_shader_parameters = {
+&"Shadow_Bit_Depth": 2,
+&"Shadow_Color": Color(0.90904874, 0.79843825, 0.94732887, 1),
+&"auto_base_texture": 1,
+&"auto_height_reduction": 0.1,
+&"auto_overlay_texture": 0,
+&"auto_shader": null,
+&"auto_slope": 3.3910001610725,
+&"bias_distance": null,
+&"blend_noise": null,
+&"blend_sharpness": null,
+&"depth_blur": null,
+&"distant_normal_scale": null,
+&"flat_terrain_normals": false,
+&"general_uniforms": null,
+&"mipmap_bias": null,
+&"mipmaps": null,
+&"noise_scale": 9.20500043397762,
+&"noise_strength": 0.0,
+&"private": null,
+&"toon_shadow": null
+}
+world_background = 0
+texture_filtering = 3
+auto_shader_enabled = true
+projection_enabled = true
+max_regions = 64
+output_roughness = false
+output_specular = false
+output_normal_map = false
+output_ambient_occlusion = false
+shader_override_enabled = true
+shader_override = ExtResource("1_molxx")

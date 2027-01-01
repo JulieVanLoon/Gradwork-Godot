@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://d3v12t3lexwui"]
+
+[ext_resource type="Shader" uid="uid://cpce3cjvkc3qk" path="res://Assets/Shaders/SH_Asset.tres" id="1_buhn7"]
+[ext_resource type="Texture2D" uid="uid://dumvhivnsn6oa" path="res://Assets/Textures/T_Foliage_Albedo.png" id="2_ajiue"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_buhn7")
+shader_parameter/Texture2DParameter = ExtResource("2_ajiue")
+shader_parameter/Shadow_Color = Color(0.9760707, 0.9042069, 0.9369299, 1)
+shader_parameter/Shadow_Bit_Depth = 2

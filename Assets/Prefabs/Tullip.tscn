@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cl4jge1aug76b"]
+
+[ext_resource type="PackedScene" uid="uid://cwlpar73xm64f" path="res://Assets/Models/SM_Tullip.fbx" id="1_bm085"]
+[ext_resource type="Material" uid="uid://d3v12t3lexwui" path="res://Assets/Materials/MAT_Foliage.tres" id="2_qxejb"]
+
+[node name="SM_Tullip" unique_id=499082585 instance=ExtResource("1_bm085")]
+
+[node name="SM_Tullip" parent="." index="0" unique_id=1335305214]
+material_override = ExtResource("2_qxejb")

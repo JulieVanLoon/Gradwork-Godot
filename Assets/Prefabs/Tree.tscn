@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://deojnk7qsgtr3"]
+
+[ext_resource type="PackedScene" uid="uid://pd0gk6c2gyma" path="res://Assets/Models/SM_Tree.fbx" id="1_wyqfp"]
+[ext_resource type="Material" uid="uid://d3v12t3lexwui" path="res://Assets/Materials/MAT_Foliage.tres" id="2_tsrmt"]
+
+[node name="SM_Tree" unique_id=807058314 instance=ExtResource("1_wyqfp")]
+
+[node name="TreeTrunk" parent="." index="1" unique_id=844508780]
+material_override = ExtResource("2_tsrmt")
+
+[node name="PineBranch" parent="TreeTrunk" index="0" unique_id=1851470258]
+material_override = ExtResource("2_tsrmt")
+gi_mode = 0
+
+[node name="PineBranch_001" parent="TreeTrunk" index="1" unique_id=960772977]
+material_override = ExtResource("2_tsrmt")
+gi_mode = 0
+
+[node name="PineBranch_002" parent="TreeTrunk" index="2" unique_id=905695108]
+material_override = ExtResource("2_tsrmt")
+gi_mode = 0
+
+[node name="PineBranch_003" parent="TreeTrunk" index="3" unique_id=1390399456]
+material_override = ExtResource("2_tsrmt")
+gi_mode = 0
+
+[node name="PineBranch_004" parent="TreeTrunk" index="4" unique_id=625598311]
+material_override = ExtResource("2_tsrmt")
+gi_mode = 0
+
+[node name="PineBranch_005" parent="TreeTrunk" index="5" unique_id=375312684]
+material_override = ExtResource("2_tsrmt")
+gi_mode = 0
+
+[node name="PineBranch_006" parent="TreeTrunk" index="6" unique_id=1870917008]
+material_override = ExtResource("2_tsrmt")
+gi_mode = 0
+
+[node name="PineBranch_007" parent="TreeTrunk" index="7" unique_id=627821656]
+material_override = ExtResource("2_tsrmt")
+gi_mode = 0
+
+[node name="PineBranch_008" parent="TreeTrunk" index="8" unique_id=1914493009]
+material_override = ExtResource("2_tsrmt")
+gi_mode = 0
+
+[node name="PineBranch_009" parent="TreeTrunk" index="9" unique_id=221636046]
+material_override = ExtResource("2_tsrmt")
+gi_mode = 0
+
+[node name="PineBranch_010" parent="TreeTrunk" index="10" unique_id=2053312925]
+material_override = ExtResource("2_tsrmt")
+gi_mode = 0
+
+[node name="PineBranch_011" parent="TreeTrunk" index="11" unique_id=889057395]
+material_override = ExtResource("2_tsrmt")
+gi_mode = 0
